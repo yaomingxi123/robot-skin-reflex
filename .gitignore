@@ -1,0 +1,20 @@
+# 仅同步已选入版本控制的研究文档和题录。新增代码目录时按需放开。
+/*
+!/.gitignore
+!/README.md
+!/Research/
+!/References/
+/Research/*
+!/Research/*.md
+/References/*
+!/References/*.md
+!/References/*.bib
+
+# 申报原件、聊天记录、人员信息、实验数据及工作流草案留在本地。
+/Report/
+/Playbook/
+/Private/
+/Data/
+*.local.md
+*.private.md
+*.local.bib
