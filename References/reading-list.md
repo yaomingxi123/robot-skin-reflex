@@ -1,14 +1,29 @@
-# 研究文献索引
+# 一　按领域查文献与资源
 
-**2026-12-25 初筛**　[逐条查公式、成果和复现范围](Evidence/README.md) · [从文献到实验](../Research/07-synthesis.md) · [抽查与复算](Evidence/checks.md)
+[四部分目录](README.md) · [一　领域题录](reading-list.md) · [二　信息提取](Evidence/README.md) · [三　大创](undergraduate.md) · [四　长期](long-term.md)
 
-2026-12-24 更新 · [选题与两阶段共读路线](../Research/06-reading-guide.md) · [返回入口](../README.md) · [BibTeX 题录](robot-skin-reflex.bib)
+[下载 BibTeX 题录](robot-skin-reflex.bib) · [企业及代码详表](resources.md) · [复算记录](Evidence/checks.md)
 
-**共 70 条，保留 R01–R40 原编号。** 第一模块先读 R44、R42、R02、R49、R51，配合 R03 界定保护性回撤。第二模块先读 R53、R58、R61、R68。用页面查找定位编号。R09–R18、R22 用于查感知能力，暂不列为动作生成的核心证据。
+共 81 条学术记录与 33 项配套资源。R01–R70 沿用首轮编号，R71–R73 补入类脑回撤和人体反馈研究。A01–A08 对应图书馆情境汇报第 22 页，保持原号并按领域归入各组。学术条目收录在 BibTeX 中，企业、仓库与数据入口另列。新增条目核到的材料层次见第二部分。
 
-61 条 DOI 文献、1 部专著、7 篇按 arXiv 版本登记的论文、1 个项目页。首轮 29 条及本轮 R41–R69 的 DOI 与题名经 Crossref 核对，另外 3 条据中文期刊。按卷期年优先，R64 暂用在线年。R42 按期刊署名清除空作者，R48 按 [PubMed](https://pubmed.ncbi.nlm.nih.gov/15709327/) 更正误列的作者，R50 按作者页更正首位作者，R53 按 PubMed 补足页码。新增条目标注实际阅读入口，部分仅核到摘要或正文片段，未逐篇全文精读。实验建议是本项目推论。
+<a id="modules"></a>
 
-## 最接近本项目的反应研究
+| 模块 | 范围 | 查方法与结果 |
+|---|---|---|
+| [01　机器人怎样响应触碰](#m01) | R01–R08、R71、A07–A08 | [提取 11 条](Evidence/01-response.md) |
+| [02　电子皮肤与可替代输入](#m02) | R09–R18 | [提取 10 条](Evidence/02-sensing.md) |
+| [03　社会触觉、双人动作与全身执行](#m03) | R19–R28、A01–A02、A04–A05 | [提取 14 条](Evidence/03-motion.md) |
+| [04　反射理论、控制与神经形态感知](#m04) | R29–R40 | [提取 12 条](Evidence/04-principles.md) |
+| [05　真人受触、条件生成与拟人性评价](#m05) | R41–R52、A03 | [提取 13 条](Evidence/05-human.md) |
+| [06　从触觉反馈到神经肌骨模型](#m06) | R53–R64、R72–R73、A06 | [提取 15 条](Evidence/06-feedback.md) |
+| [07　从人的规律迁移到机器人](#m07) | R65–R70 | [提取 6 条](Evidence/07-transfer.md) |
+| [08　六家企业的能力边界](#m08) | E01–E06 | [提取 6 条](Evidence/08-industry.md) |
+| [09　十三个仓库的可复用部分](#m09) | G01–G13 | [提取 13 条](Evidence/09-repos.md) |
+| [10　配套数据、模型与补充实现](#m10) | X01–X14 | [提取 14 条](Evidence/10-assets.md) |
+
+<a id="m01"></a>
+
+## 01　机器人怎样响应触碰
 
 ### R01 · Babayeva, Rustler, Hoffmann（2026）
 
@@ -66,7 +81,30 @@ ACM Transactions on Human-Robot Interaction 12(2)，1–49 · DOI 10.1145/352611
 
 HuggieBot 研究拥抱内的保持、摩擦、轻拍与挤压。将手势识别、回应偏好和机器人行为验证拆开，适合借鉴研究设计。
 
-## 电子皮肤、感知系统及替代路线
+### R71 · Wang 等（2023） · IEEE Robotics and Automation Letters
+
+[A Bio-Plausible Approach to Realizing Heat-Evoked Nociceptive Withdrawal Reflex on the Upper Limb of a Humanoid Robot](https://doi.org/10.1109/LRA.2023.3268624) · [机构摘要](https://pure.johnshopkins.edu/en/publications/a-bio-plausible-approach-to-realizing-heat-evoked-nociceptive-wit/) · [信息提取](Evidence/01-response.md#r71)
+
+人形机器人上验证部位和强度相关的回撤，并展示时间与空间总和效应。热伤害输入与轻拍的感受通路不同。
+
+### A07 · Wang 等（2026） · arXiv 预印本
+
+[Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.35450) · [项目与结果](https://ggkiller-air.github.io/Uni-VLaT/) · [数据](https://huggingface.co/datasets/landauros/Uni-VLaT) · [信息提取](Evidence/01-response.md#a07)
+
+五项实机任务的平均成功率由无触觉时的 32% 升到 75%。该指标衡量任务达成，不能推断人体行为相似度。
+
+### A08 · Burns 等（2025） · IEEE Transactions on Affective Computing
+
+[Creating an Affective Robot That Feels Both Touch and Emotion](https://doi.org/10.1109/TAFFC.2025.3647658) · [机构题录](https://ellis-stuttgart.eu/publications/Burns25-TAC-Emotion/) · [信息提取](Evidence/01-response.md#a08)
+
+实现随触碰变化的情感回应。人工情绪状态无法直接作为神经通路的生理证据。
+
+
+[回到目录](#modules)
+
+<a id="m02"></a>
+
+## 02　电子皮肤与可替代输入
 
 ### R09 · Dahiya, Metta, Valle 等（2010）
 
@@ -138,7 +176,12 @@ Science Robotics 9(93)，eadn4008 · DOI 10.1126/scirobotics.adn4008
 
 高分辨率关节力矩感知也能在特定平台定位触碰。用作挑战电子皮肤必要性的反例，和仅使用本体信息的方案比较。
 
-## 社会触觉、数据、评价与运动执行
+
+[回到目录](#modules)
+
+<a id="m03"></a>
+
+## 03　社会触觉、双人动作与全身执行
 
 ### R19 · Huisman（2017）
 
@@ -210,7 +253,36 @@ arXiv 预印本 · 2607.06052
 
 ThorArena 将人体运动与双手施力同步记录并在仿真中回放。可借鉴外力与动作对齐，但手端主动施力有别于被触者的全身受力。
 
-## 反射、运动控制与类脑计算
+### A01 · Schmuck 等（2025） · International Journal of Social Robotics
+
+[SANG: Socially Aware Navigation Between Groups](https://doi.org/10.1007/s12369-025-01250-5) · [信息提取](Evidence/03-motion.md#a01)
+
+研究报告较好的平滑性和群体交互指标。导航中的人类判断不能外推到受触后的拟人感。
+
+### A02 · Arlt 等（2025） · 2025 IEEE-RAS 24th International Conference on Humanoid Robots (Humanoids)
+
+[A Humanoid Robot Asks Humans for Help to Navigate Elevators](https://doi.org/10.1109/Humanoids65713.2025.11203138) · [作者稿](https://h2t.iar.kit.edu/pdf/Arlt2025.pdf) · [信息提取](Evidence/03-motion.md#a02)
+
+在仿真与 ARMAR-7 实机中验证协作乘梯。人协助产生的成功不能归入完全自主执行。
+
+### A04 · Allshire 等（2025） · Proceedings of The 9th Conference on Robot Learning
+
+[Visual Imitation Enables Contextual Humanoid Control](https://proceedings.mlr.press/v305/allshire25a.html) · [项目](https://www.videomimic.net/) · [实现](https://github.com/hongsukchoi/VideoMimic) · [信息提取](Evidence/03-motion.md#a04)
+
+实机演示坐立和上下楼梯。实验没有直接检验被触碰时能否打断坐姿动作。
+
+### A05 · Zheng 等（2022） · IEEE Transactions on Robotics
+
+[Autonomous Learning of Page Flipping Movements via Tactile Feedback](https://doi.org/10.1109/TRO.2022.3168731) · [DFKI](https://www.dfki.de/en/web/research/projects-and-publications/publication/13545) · [信息提取](Evidence/03-motion.md#a05)
+
+七自由度机械臂和触觉夹爪完成实机验证。研究对象是纸张接触，未同时测人拍肩。
+
+
+[回到目录](#modules)
+
+<a id="m04"></a>
+
+## 04　反射理论、控制与神经形态感知
 
 ### R29 · Sherrington（1906）
 
@@ -296,7 +368,12 @@ Proceedings of the National Academy of Sciences 122(52)，e2520922122 · DOI 10.
 
 香港城市大学等提出带保护性触发和受损定位的神经形态皮肤。工程上的伤害信号检测不等于主观痛觉，也未直接解释人体施力规律。
 
-## 第一模块 · 受触行为、生成与评价
+
+[回到目录](#modules)
+
+<a id="m05"></a>
+
+## 05　真人受触、条件生成与拟人性评价
 
 ### R41 · Shiomi、Minato、Ishiguro（2017） · 机器人受触
 
@@ -394,7 +471,18 @@ Applied Sciences 12(18)，9193 · [期刊摘要](https://www.mdpi.com/2076-3417/
 
 人以不同方式触摸机器人，研究其回应对好感、安心感和继续互动意愿的影响。主观互动体验可以单列，不能直接作为真人行为相似度。
 
-## 第二模块 · 从触觉反馈到神经肌肉模型
+### A03 · McGinnis 等（2021） · The Journal of Academic Librarianship
+
+[The library as a liminal space: Finding a seat of one's own](https://doi.org/10.1016/j.acalib.2020.102263) · [信息提取](Evidence/05-human.md#a03)
+
+90% 的受访者会寻找特定座位类型。自报偏好不能给出机器人应保持的社交距离。
+
+
+[回到目录](#modules)
+
+<a id="m06"></a>
+
+## 06　从触觉反馈到神经肌骨模型
 
 ### R53 · Johansson、Westling（1987） · 指端调力
 
@@ -492,7 +580,30 @@ Advanced Intelligent Systems，e70590 · [正文 §3](https://advanced.onlinelib
 
 肌骨机器人的机械长度反馈能产生反射样行为。检验类脑模型前要排除机械反馈也能解释的现象。该结构与电驱人形平台不同，不能照搬参数。
 
-## 两阶段的连接 · 人际交互、迁移与力控制
+### R72 · Nakajima 等（2006） · Clinical Neurophysiology
+
+[Location-specific and task-dependent modulation of cutaneous reflexes in intrinsic human hand muscles](https://doi.org/10.1016/j.clinph.2005.09.017) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/16376142/) · [信息提取](Evidence/06-feedback.md#r72)
+
+在复合任务中，刺激拇指或食指引出的外展小指肌 E2 比单独外展小指时更强。不能据此规定机械轻拍反应时。
+
+### R73 · Kasuga 等（2022） · Journal of Neurophysiology
+
+[Integration of proprioceptive and visual feedback during online control of reaching](https://doi.org/10.1152/jn.00639.2020) · [论文全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8794063/) · [Dryad 数据](https://doi.org/10.5061/dryad.b2rbnzsdf) · [信息提取](Evidence/06-feedback.md#r73)
+
+实验一加入视觉没有显著增大肌肉响应幅度，但降低了方差。实验二两种扰动方向冲突时，视觉作用更明显。
+
+### A06 · Mitsutake 等（2023） · Human Movement Science
+
+[Effects of passive interpersonal light touch during walking on postural control responses: An exploratory study](https://doi.org/10.1016/j.humov.2022.103051) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36587434/) · [信息提取](Evidence/06-feedback.md#a06)
+
+轻触条件下步速增加、颈部摆动减小。持续接触引起的姿势调整与短促提醒有别。
+
+
+[回到目录](#modules)
+
+<a id="m07"></a>
+
+## 07　从人的规律迁移到机器人
 
 ### R65 · Cabibihan、El-Noamany、Ahmed 等（2022） · 人际握手
 
@@ -541,3 +652,66 @@ The International Journal of Robotics Research 32(8)，971–983 · [期刊摘�
 机器人 44(3)，310–320 · [《机器人》题录与摘要](https://robot.sia.cn/cn/article/doi/10.13973/j.cnki.robot.210045?viewType=HTML) · [原文式 4 和表 2](https://robot.sia.cn/cn/article/pdf/preview/10.13973/j.cnki.robot.210045.pdf)
 
 15 位被试、10 类手势，比较被试内和跨被试分类。可用来说明输入识别和跨人检验，分类准确率不能当作拟人回应质量。
+
+
+[回到目录](#modules)
+
+<a id="m08"></a>
+
+## 08　六家企业的能力边界
+
+| 编号 | 资源及来源 | 可查内容 |
+|---|---|---|
+| [E01](Evidence/08-industry.md#e01) | [傅利叶 FOURIER · GR-3](https://fftai.com/en/grx/gr3) | 傅利叶 GR-3 怎样把身体接触表现为可感知的社交回应？ |
+| [E02](Evidence/08-industry.md#e02) | [帕西尼 PAXINI · GEN4](https://www.paxini.com/cn/ax/gen4) | 帕西尼第四代触觉模组能给出哪些接触维度？ |
+| [E03](Evidence/08-industry.md#e03) | [宇树 Unitree · G1](https://www.unitree.com/mobile/g1/) | 宇树 G1 是否能直接重现人拍肩后的独立转头？ |
+| [E04](Evidence/08-industry.md#e04) | [AIRSKIN · 压敏软垫](https://airskin.io/airskin-technology/) | AIRSKIN 怎样把碰撞检测转为工业保护信号？ |
+| [E05](Evidence/08-industry.md#e05) | [NVIDIA · SONIC 模型卡](https://github.com/NVlabs/GR00T-WholeBodyControl/blob/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/docs/source/model_card.md) | NVIDIA SONIC 接收多长时间的未来动作参考？ |
+| [E06](Evidence/08-industry.md#e06) | [Meta FAIR · Sparsh](https://ai.meta.com/blog/fair-robotics-open-source/) | Meta FAIR 能否用视觉式触觉预训练降低标注成本？ |
+
+[回到目录](#modules)
+
+<a id="m09"></a>
+
+## 09　十三个仓库的可复用部分
+
+| 编号 | 资源及来源 | 可查内容 |
+|---|---|---|
+| [G01](Evidence/09-repos.md#g01) | [robotology/react-control](https://github.com/robotology/react-control/tree/45dc7b9c180a372c4fecf9df4b969b4142cd16f0) | 能否借用 iCub 的反应式到达控制？ |
+| [G02](Evidence/09-repos.md#g02) | [empriselab/CushSense](https://github.com/empriselab/CushSense/tree/f189f77dc55b8b1ae1d677506ff52c204489f2be) | 怎样从不同织物单元的读数得到可比较的物理量？ |
+| [G03](Evidence/09-repos.md#g03) | [dakaraisc/VR-gesture-dataset](https://github.com/dakaraisc/VR-gesture-dataset/tree/6a085048c281d0ee6616d2151eb4bb8d18cdfc92) | 怎样在虚拟环境中重建手与受触表面的相对位置？ |
+| [G04](Evidence/09-repos.md#g04) | [unitreerobotics/unitree_ros](https://github.com/unitreerobotics/unitree_ros/tree/743b282fe037feace1e4a4b7e3439fbbdb16c4b6) | 能否从公开描述核实 G1 的关节能力？ |
+| [G05](Evidence/09-repos.md#g05) | [NVlabs/GR00T-WholeBodyControl](https://github.com/NVlabs/GR00T-WholeBodyControl/tree/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda) | 能否将生成的反应交给现有全身跟踪器？ |
+| [G06](Evidence/09-repos.md#g06) | [liangxuy/Inter-X](https://github.com/liangxuy/Inter-X/tree/7902f35e93312b7d0577a801f270862501485bb6) | 能否获取带双方角色和顺序的双人动捕？ |
+| [G07](Evidence/09-repos.md#g07) | [tr3e/InterGen](https://github.com/tr3e/InterGen/tree/b1750df4a859443b8a69329f759ce3a7503ae179) | 能否借 InterHuman 丰富双人动作原语？ |
+| [G08](Evidence/09-repos.md#g08) | [YanjieZe/GMR](https://github.com/YanjieZe/GMR/tree/25f56db79ac411258b377b6d4ccba0c8ff3372ac) | 怎样把人的关节运动转成 G1 能执行的动作？ |
+| [G09](Evidence/09-repos.md#g09) | [HybridRobotics/supermimic](https://github.com/HybridRobotics/supermimic/tree/d6544542d7fccca325658216f9fc786d1cb52931) | 能否低成本训练自己的动作跟踪策略？ |
+| [G10](Evidence/09-repos.md#g10) | [facebookresearch/sparsh](https://github.com/facebookresearch/sparsh/tree/fee6a05a97330eca014b59c71ac41596fe3974a7) | 能否复用触觉图像特征及其下游评估套件？ |
+| [G11](Evidence/09-repos.md#g11) | [MyoHub/myosuite](https://github.com/MyoHub/myosuite/tree/16bee1a93a33f373337ac42a144f9ec944d9c4cc) | 怎样先在仿真中研究肌肉、姿态和负载对行为的影响？ |
+| [G12](Evidence/09-repos.md#g12) | [clear-nus/TactileSGNet](https://github.com/clear-nus/TactileSGNet/tree/f224d3878d165dd2525c7664582ef7449bf0c689) | 事件式触觉能否按邻接结构编码再分类？ |
+| [G13](Evidence/09-repos.md#g13) | [robotology/peripersonal-space](https://github.com/robotology/peripersonal-space/tree/d3cf9768d29293c271441ba6e9a80e821f733bdc) | 能否利用接近过程预测接触将发生在哪里？ |
+
+[回到目录](#modules)
+
+<a id="m10"></a>
+
+## 10　配套数据、模型与补充实现
+
+| 编号 | 资源及来源 | 可查内容 |
+|---|---|---|
+| [X01](Evidence/10-assets.md#x01) | [GenTact Toolbox · 任务相关布点与设计工具](https://github.com/HIRO-group/GenTact/tree/1204fa5f9918140802c27e4878644a86340d99a7) | 接触频率和空间邻近能否指导皮肤设计？ |
+| [X02](Evidence/10-assets.md#x02) | [ReGenNet · 响应生成与评测代码](https://github.com/liangxuy/ReGenNet/tree/062755bec91093fbe21d69d5134dfa1d5c937649) | R49 的动作反应扩散模型有无可运行入口？ |
+| [X03](Evidence/10-assets.md#x03) | [sc_modulation · 上位与脊髓调节](https://github.com/AliceBrue/sc_modulation/tree/213709bfe8677b3d2eea4bfa1d1306baabd009fc) | R61 的神经肌骨模型可从哪里开始核对？ |
+| [X04](Evidence/10-assets.md#x04) | [Nociceptive-Reflexes · 问卷与反射代码](https://github.com/Humanoids-CTU/Nociceptive-Reflexes/tree/9b386ba9396f55048ced2fa077f87a71441f9b4c) | R01 能否从作者问卷核对四项偏好并查看回撤实现？ |
+| [X05](Evidence/10-assets.md#x05) | [Affective_touch · iCub 情感触摸数据与采集](https://github.com/qiaoqiao2323/Affective_touch/tree/6a99978c1590c6924dab2c3bfbd0f768a8d96a0d) | R21 能否直接利用人的触摸行为特征？ |
+| [X06](Evidence/10-assets.md#x06) | [NI-skins · 分层触觉阵列](https://github.com/jioy/NI-skins/tree/351ee0bddfb89338a02f9348e21afcdb250b5aee) | R16 的分层皮肤有没有数据和训练实现？ |
+| [X07](Evidence/10-assets.md#x07) | [CoST · 假臂压力原始数据](https://doi.org/10.4121/uuid:5ef62345-3b3e-479c-8e1d-c922748c9b29) | 能否先用真实压力帧搭建接触特征流程？ |
+| [X08](Evidence/10-assets.md#x08) | [EmArm · 意图识别数据](https://doi.org/10.6084/m9.figshare.30360328) | EmArm 的人类意图识别数据能否直接打开？ |
+| [X09](Evidence/10-assets.md#x09) | [BONES-SEED · 人体动作与机器人参考](https://huggingface.co/datasets/bones-studio/seed) | SONIC 的人体动作训练资源能否支撑我们的运动原语库？ |
+| [X10](Evidence/10-assets.md#x10) | [GENEA 2022 · 评分、刺激与分析](https://doi.org/10.5281/zenodo.6940057) | R51 的匹配评分能否不重新招募评价者就复核？ |
+| [X11](Evidence/10-assets.md#x11) | [DaRUS · arm26 肌梭闭环模型](https://doi.org/10.18419/DARUS-4765) | 如何定位 R62 的专用模型而不只找到基础模拟器？ |
+| [X12](Evidence/10-assets.md#x12) | [mjlab_research · SuperMimic 依赖](https://github.com/HybridRobotics/mjlab_research/tree/379c55e88b1dec73f93943e524a879b2ebbf45c5) | G09 依赖的研究版环境是否有公开源？ |
+| [X13](Evidence/10-assets.md#x13) | [Dryad · Kasuga 在线伸手运动学与肌电](https://doi.org/10.5061/dryad.b2rbnzsdf) | 没有自采数据时可以从何处查找同一扰动的运动与肌电？ |
+| [X14](Evidence/10-assets.md#x14) | [Hugging Face · Uni-VLaT 机器人示范](https://huggingface.co/datasets/landauros/Uni-VLaT) | 能否用已发布的全身触觉与动作记录检查机器人输入格式？ |
+
+[回到目录](#modules)

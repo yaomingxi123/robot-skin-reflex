@@ -4,18 +4,24 @@
 
 人被触碰后怎样选择动作、何时回应、怎样接续原任务？我们希望让机器人重现这些行为规律。沿用现有电子皮肤，研究重点放在拟人反应生成与评价。早期材料中的皮肤分区和保护性退让保留作背景及备选对照。
 
+## [文献库 · 四部分](References/README.md)
+
+[一　领域题录](References/reading-list.md) · [二　关键信息提取](References/Evidence/README.md) · [三　大创阅读梯度](References/undergraduate.md) · [四　长期研究梯度](References/long-term.md)
+
+大创先观察和评价受触行为，长期研究进一步解释神经反馈与调力机制。优先级以文献库第三、四部分为准。
+
 ## 从哪里读起
 
 | 当前工作 | 文档 | 读完后可以作出的决定 |
 | --- | --- | --- |
 | **先看目前的研究结论** | [总报告与实验验收](Research/07-synthesis.md) | 确定哪些结论可以引用、哪些材料可以直接用、实验还缺什么 |
-| **逐条查证** | [101 张证据卡与 10 组汇总](References/Evidence/README.md) · [离线检索页](References/Evidence/atlas.html) · [复算记录](References/Evidence/checks.md) | 在线读 Markdown，或下载 HTML 在浏览器中按论文、企业、资源、复现条件与公式检索 |
+| **逐条查证** | [114 张证据卡与 10 组汇总](References/Evidence/README.md) · [离线检索页](References/Evidence/atlas.html) · [复算记录](References/Evidence/checks.md) | 在线读 Markdown，或下载 HTML 在浏览器中按论文、企业、资源、复现条件与公式检索 |
 | **准备先导实验** | [事件字典](Research/08-event-schema.md) · [空白试次表](References/Evidence/trial-template.csv) | 把对照、未观察到反应、提前转向、任务完成和不可判读分开记录 |
 | **先确认研究方向** | [拟人反应与已有工作的边界](Research/05-humanlike-response.md) | 区分行为拟人性、主观拟人感和自然度，讨论第一模块最小对照 |
 | **按当前方向选文献、写背景** | [两阶段共读路线与开题引用建议](Research/06-reading-guide.md) | 选择真人参照、生成和评价对照，规划神经调力需要的数据 |
 | 了解触觉感知和保护性退让 | [共读笔记与推导](Research/04-paper-club.md) · [交互图册](Research/robot-skin-reading.html) · [PDF](Research/robot-skin-reading.pdf) | 了解早期探索中的传感和物理分离问题 |
-| 回顾早期技术调研 | [首轮大纲](Research/01-background.md) · [方法脉络](Research/02-methods.md) | 感知与退让的背景参考，当前选题以 05、06 为准 |
-| 查原始出处 | [70 条文献](References/reading-list.md) · [BibTeX](References/robot-skin-reflex.bib) | R41–R52 聚焦行为、生成及评价，R53–R64 聚焦反馈与模型，R65–R70 补充对照与迁移 |
+| 回顾早期技术调研 | [首轮大纲](Research/01-background.md) · [方法脉络](Research/02-methods.md) | 感知与退让的背景参考，选题演变见 05、06，最新优先级见文献库 |
+| 查原始出处 | [81 条学术记录](References/reading-list.md) · [BibTeX](References/robot-skin-reflex.bib) | 新增 R71–R73 及 A01–A08，保留早期文档中的原编号 |
 | 看产品、数据和实现 | [6 家企业与 13 个 GitHub 项目](References/resources.md) | 确定能复用的材料、需要授权的数据与须另测的输入 |
 | 继续检索 | [下一轮精读提纲](Research/03-next-search.md) | 优先找会推翻选题假设的工作，并记录证据 |
 
