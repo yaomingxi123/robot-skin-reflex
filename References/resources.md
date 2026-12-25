@@ -1,5 +1,7 @@
 # 企业、公开代码与数据入口
 
+**2026-12-25 补充核查**　[企业逐项说明](Evidence/08-industry.md) · [代码、权重和许可](Evidence/09-repos.md) · [另外 12 组数据与模型](Evidence/10-assets.md) · [复算记录](Evidence/checks.md)。下表保留首轮 GitHub 自动识别的仓库标记。具体文件、权重和数据授权请同时看新版卡片与各自的许可原文。
+
 2026-12-23 · [项目入口](../README.md) · [文献编号](reading-list.md)
 
 ## 从同一次触碰看六种产品或研究定位

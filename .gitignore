@@ -6,9 +6,18 @@
 !/References/
 /Research/*
 !/Research/*.md
+!/Research/robot-skin-reading.html
+!/Research/robot-skin-reading.pdf
+!/Research/withdrawal-votes.png
 /References/*
 !/References/*.md
 !/References/*.bib
+!/References/Evidence/
+/References/Evidence/*
+!/References/Evidence/*.md
+!/References/Evidence/atlas.html
+!/References/Evidence/trial-template.csv
+!/References/Evidence/verify.py
 
 # 申报原件、聊天记录、人员信息、实验数据及工作流草案留在本地。
 /Report/

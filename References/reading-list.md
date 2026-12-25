@@ -1,10 +1,12 @@
 # 研究文献索引
 
-截至 2026-12-23 的首轮选读 · [返回入口](../README.md) · [BibTeX 题录](robot-skin-reflex.bib)
+**2026-12-25 初筛**　[逐条查公式、成果和复现范围](Evidence/README.md) · [从文献到实验](../Research/07-synthesis.md) · [抽查与复算](Evidence/checks.md)
 
-40 条记录包括 31 篇期刊、会议或书章文献，1 部专著，7 篇按 arXiv 版本登记的论文，以及 1 个作者项目页。29 条 DOI 通过 Crossref 批量核对，另 2 条来自中文期刊题录。已出版版本优先采用卷期年。按预印本登记只说明本轮核对的版本。索引依据摘要、论文片段、作者页与出版记录编写，未逐篇全文复核。每条末句中的实验建议属于本项目的推论。
+2026-12-24 更新 · [选题与两阶段共读路线](../Research/06-reading-guide.md) · [返回入口](../README.md) · [BibTeX 题录](robot-skin-reflex.bib)
 
-**时间有限时**，先读 R13 理清系统，再读 R07、R01 确定如何比较动作，接着用 R02、R03、R05 检查创新边界，最后读 R18、R22 质疑是否需要更密的皮肤。R29 起为第二模块的储备。
+**共 70 条，保留 R01–R40 原编号。** 第一模块先读 R44、R42、R02、R49、R51，配合 R03 界定保护性回撤。第二模块先读 R53、R58、R61、R68。用页面查找定位编号。R09–R18、R22 用于查感知能力，暂不列为动作生成的核心证据。
+
+61 条 DOI 文献、1 部专著、7 篇按 arXiv 版本登记的论文、1 个项目页。首轮 29 条及本轮 R41–R69 的 DOI 与题名经 Crossref 核对，另外 3 条据中文期刊。按卷期年优先，R64 暂用在线年。R42 按期刊署名清除空作者，R48 按 [PubMed](https://pubmed.ncbi.nlm.nih.gov/15709327/) 更正误列的作者，R50 按作者页更正首位作者，R53 按 PubMed 补足页码。新增条目标注实际阅读入口，部分仅核到摘要或正文片段，未逐篇全文精读。实验建议是本项目推论。
 
 ## 最接近本项目的反应研究
 
@@ -13,21 +15,21 @@
 [Design and Human Evaluation of Tactile Withdrawal Reflexes for a Skin-Covered Robot Arm](https://arxiv.org/abs/2607.22249)
 arXiv 预印本 · 2607.22249
 
-最接近反应选择的对照。15 人比较统一回撤、部位相关关节回撤、局部法向回撤。统一动作在若干主观项更优，法向方案的恰当性更高。机械臂结论不能直接移植到双足机器人。
+15 人比较统一回撤、部位相关关节回撤、局部法向回撤。统一动作在若干主观项得票更多，法向方案在恰当性投票中仅领先一票。该排序不足以说明普遍优势。机械臂结论不能直接移植到双足机器人。
 
 ### R02 · Jeong, Ma, Kim 等（2026）
 
 [Temporally Decoupled Touch-Responsive Humanoid Interaction with Interruptible Motion Execution](https://tmjeong1103.github.io/TRHI/)
 作者项目页，标注 Humanoids 2026 接收
 
-上半身平台把快速中断、较慢的类别和视觉更新分开，等合适的姿态节点再改向。约 14 ms 是命令级推算，不含等待节点和执行器。需跟进正式论文。
+上半身平台把快速中断、较慢的类别和视觉更新分开，等合适的姿态节点再改向。约 14 ms 是命令级推算，不含等待节点和执行器。60 次交互中 55 次选到预设转移，此指标评价预设行为执行，不能当作与真人选择的一致率。
 
 ### R03 · Wang, Li, Chen 等（2026）
 
 [ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control](https://arxiv.org/abs/2611.04424)
 arXiv 预印本 · 2611.04424
 
-G1 上把保护性回撤与全身策略配合，关注冲击与恢复。对照延迟比单报控制频率更有说服力。[项目页](https://minusmodulo.github.io/reflexarc-website/)查阅时标示代码待发布。
+G1 上把保护性回撤与全身策略配合，利用人类换位动作先验塑造持续退让，关注冲击与恢复。要与“在相同条件下人是否选择退让”区分。[项目页](https://minusmodulo.github.io/reflexarc-website/)查阅时标示代码待发布。
 
 ### R04 · Rozlivek, Roncone, Pattacini 等（2025）
 
@@ -53,9 +55,9 @@ Mechatronics 107，103307 · DOI 10.1016/j.mechatronics.2025.103307
 ### R07 · Lehmann, Rojik, Friebe 等（2022）
 
 [Hey, Robot! An Investigation of Getting Robot’s Attention Through Touch](https://doi.org/10.1007/978-3-031-24667-8_35)
-Social Robotics 13817，388–401 · DOI 10.1007/978-3-031-24667-8_35
+Social Robotics 13817，388–401 · [作者稿 §4.1](https://arxiv.org/pdf/2209.00414)
 
-让人触碰 NAO 或 Pepper 的手以引起注意。受触手向后更受偏好，另一侧动作选择因平台而异。给出了跨机体移植需实测的理由。
+让人触碰 NAO 或 Pepper 的手以引起注意。分平台看，最高票的动作都包含受触手后撤，但作者合并检验 p=0.13。作者稿表 1 的合计行与分组数相差一票，不能把方向趋势写作普遍偏好。
 
 ### R08 · Block, Seifi, Hilliges 等（2023）
 
@@ -99,7 +101,7 @@ IEEE Robotics and Automation Letters 4(4)，4247–4254 · DOI 10.1109/LRA.2019.
 [A Comprehensive Realization of Robot Skin: Sensors, Sensing, Control, and Applications](https://doi.org/10.1109/JPROC.2019.2933348)
 Proceedings of the IEEE 107(10)，2034–2051 · DOI 10.1109/JPROC.2019.2933348
 
-从单元、空间映射到控制与应用的系统性入口。建议最先阅读，用同一组问题整理不同硬件。
+从单元、空间映射到控制与应用的系统性入口。需要核实硬件与输入约束时查阅。
 
 ### R14 · Bao, Tao, Zhao 等（2023）
 
@@ -293,3 +295,249 @@ NeuroAI 观点文章，强调具身任务中的适应与评价。适合支撑跨
 Proceedings of the National Academy of Sciences 122(52)，e2520922122 · DOI 10.1073/pnas.2520922122
 
 香港城市大学等提出带保护性触发和受损定位的神经形态皮肤。工程上的伤害信号检测不等于主观痛觉，也未直接解释人体施力规律。
+
+## 第一模块 · 受触行为、生成与评价
+
+### R41 · Shiomi、Minato、Ishiguro（2017） · 机器人受触
+
+[Subtle Reaction and Response Time Effects in Human-Robot Touch Interaction](https://doi.org/10.1007/978-3-319-70022-9_24)
+
+Social Robotics 10652，242–251 · 作者稿 · [ERICA 实验](https://masahiroshiomi.jp/page/PDF/2017_ICSR_ERICA_Submit.pdf)
+
+12 人体验拍肩后的微动作与不同等待时间。微动作影响被感知的拟人性。可复用作有无微动作的对照，不能由参与者偏好倒推出真人的启动时延。
+
+### R42 · Shiomi、Minato、Ishiguro（2020） · 机器人受触
+
+[Effects of Robot’s Awareness and its Subtle Reactions Toward People’s Perceived Feelings in Touch Interaction](https://doi.org/10.20965/jrm.2020.p0043)
+
+Journal of Robotics and Mechatronics 32(1)，43–50 · [期刊摘要](https://www.fujipress.jp/jrm/rb/robot003200010043/) · [期刊全文 §4–5](https://www.jstage.jst.go.jp/article/jrobomech/32/1/32_43/_pdf)
+
+20 人实验发现，机器人没有事先表现出觉察时，细微反应能提高拟人性评分。拟人评分的交互项 p=0.006，偏好评分的交互项 p=0.059。比较策略时需控制触前朝向与可见性，不能把“被观察者看出它已注意”当作内部注意状态。
+
+### R43 · Kubota、Kimoto、Iio 等（2021） · 视频评价
+
+[From When to When: Evaluating Naturalness of Reaction Time via Viewing Turn around Behaviors](https://doi.org/10.3390/app112311424)
+
+Applied Sciences 11(23)，11424 · 期刊正文，实验 I、II
+
+分开操纵触碰至起动的等待和转身持续时间。不同人像、机器人对应的自然度偏好组合有差异。两个时长单独记，不能把某一形态上最受欢迎的组合当成人体常数。
+
+### R44 · Blythe、Hamdani、Barnes（2024） · 真人受触
+
+[Tactile engagement of prospective next speakers in Indonesian multiparty conversations](https://doi.org/10.1017/S0047404523000441)
+
+Language in Society 53(4)，671–705 · [会话语料分析](https://www.cambridge.org/core/journals/language-in-society/article/tactile-engagement-of-prospective-next-speakers-in-indonesian-multiparty-conversations/E77E1EF41A3F1E2CEE45A1FD02FAA3DD)
+
+多人谈话中，触碰和提问可以共同引导受触者把目光转向对方。借鉴逐事件记录目光、发声和应答顺序。自然会话同时包含多种线索，无法单独估计轻拍的因果效应。
+
+### R45 · Hitzmann、Sumioka、Shiomi（2023） · 机器人拍人
+
+[Touch Me Right: Lateral Preferences During Touch in Human-Robot-Interactions](https://doi.org/10.1109/RO-MAN57019.2023.10309439)
+
+2023 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)，323–330 · [作者稿](https://masahiroshiomi.jp/page/PDF/ROMAN2023_Arne_AcceptedVersion.pdf)
+
+机器人拍肩发起问候，比较语音时机和挥手提示，左右肩差异值得控制。记录拍肩侧和提示时间。交互方向与人拍机器人相反，主观印象不能替代受触者的动作测量。
+
+### R46 · Tang、Zhang、Wang 等（2025） · 人体抑制
+
+[Electrophysiological activity underlying motor inhibition facilitated by touch](https://doi.org/10.1093/cercor/bhaf009)
+
+Cerebral Cortex 35(2)，bhaf009 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/39895056/)
+
+20 人停止信号任务比较自我触碰、他人触碰和无触碰，测停止表现与脑电。用于设计“是否成功停下”和时序指标。按信号停止手指动作与自发中断拿取是两种任务。
+
+### R47 · Tang、Wang、Zhang 等（2026） · 人体启动
+
+[Touch-Related Electrophysiology Activity Promotes Human Movements Initiation](https://doi.org/10.1109/TNSRE.2026.3710353)
+
+IEEE Transactions on Neural Systems and Rehabilitation Engineering 34，3199–3211 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/42406664/)
+
+触觉 Go/No-Go 任务中，触碰条件影响运动启动反应时。与 R46 配读，区分启动和抑制的测量。两项研究没有在同一次自然拍肩中测量二者的竞争。
+
+### R48 · Monk、Boehm-Davis、Trafton（2004） · 任务恢复
+
+[Recovering From Interruptions: Implications for Driver Distraction Research](https://doi.org/10.1518/hfes.46.4.650.56816)
+
+Human Factors 46(4)，650–663 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/15709327/)
+
+任务切换实验比较打断时机、类型及年龄对恢复耗时的影响。可将恢复与首次回应分别计时。原任务涉及注意切换，不能直接预言伸手拿取哪个阶段最容易中断。
+
+### R49 · Xu、Zhou、Yan 等（2024） · 在线反应生成
+
+[ReGenNet: Towards Human Action-Reaction Synthesis](https://doi.org/10.1109/CVPR52733.2024.00173)
+
+2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)，1759–1769 · [CVPR 正文](https://openaccess.thecvf.com/content/CVPR2024/papers/Xu_ReGenNet_Towards_Human_Action-Reaction_Synthesis_CVPR_2024_paper.pdf) · [代码](https://github.com/liangxuy/ReGenNet)
+
+将双人动作拆成发起者和回应者，用扩散模型生成回应。优先核查推理时是否只用当时可见信息。生成合理的双人运动尚不能检验“某次实测触碰额外改变了什么”。
+
+### R50 · Liu、Chen、Yi（2025） · 在线全身反应
+
+[Interactive Humanoid: Online Full Body Human Motion Reaction Synthesis with Social Affordance Forecasting and Canonicalization](https://doi.org/10.1109/3DV66043.2025.00136)
+
+2025 International Conference on 3D Vision (3DV)，1440–1450 · [3DV 摘要](https://ieeexplore.ieee.org/document/11125624) · [作者页](https://yunzeliu.github.io/iHuman/)
+
+引入人的动作、物体与交互关系，预测可能的后续动作。提示拿取对象也可能影响反应。可作纯运动信息对照，不能等同于实测接触输入或真机控制。
+
+### R51 · Yoon、Wolfert、Kucherenko 等（2022） · 评价方法
+
+[The GENEA Challenge 2022: A large evaluation of data-driven co-speech gesture generation](https://doi.org/10.1145/3536221.3558058)
+
+Proceedings of the 2022 International Conference on Multimodal Interaction，736–747 · [ICMI 正文 §5–6](https://svito-zar.github.io/papers/yoon2022genea.pdf)
+
+分别评估说话手势像人程度和与语音的匹配程度，采用配对错置降低动作质量对匹配评分的干扰。迁移时可固定动作、互换触前情境。此法在拍肩场景仍需验证。
+
+### R52 · Okuda、Takahashi、Tsuichihara（2022） · 机器人受触
+
+[Human Response to Humanoid Robot That Responds to Social Touch](https://doi.org/10.3390/app12189193)
+
+Applied Sciences 12(18)，9193 · [期刊摘要](https://www.mdpi.com/2076-3417/12/18/9193)
+
+人以不同方式触摸机器人，研究其回应对好感、安心感和继续互动意愿的影响。主观互动体验可以单列，不能直接作为真人行为相似度。
+
+## 第二模块 · 从触觉反馈到神经肌肉模型
+
+### R53 · Johansson、Westling（1987） · 指端调力
+
+[Signals in tactile afferents from the fingers eliciting adaptive motor responses during precision grip](https://doi.org/10.1007/BF00236210)
+
+Experimental Brain Research 66(1)，141–154 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/3582528/)
+
+精细抓持中，微滑移引起触觉传入活动，随后握力与负载力的比值调整。关注输入、负载和主动握力的分离。指尖微滑与肩部轻拍的反应时间不可互换。
+
+### R54 · Pruszynski、Johansson、Flanagan（2016） · 跨手触觉反馈
+
+[A Rapid Tactile-Motor Reflex Automatically Guides Reaching toward Handheld Objects](https://doi.org/10.1016/j.cub.2016.01.027)
+
+Current Biology 26(6)，788–792 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/26898466/)
+
+一手经杆件获得目标改变的触觉信息，另一只手迅速修正伸手轨迹。受刺激部位与响应部位可以不同。该触觉信息直接指示目标位移，社交拍肩未必有这种映射。
+
+### R55 · Reschechtko、Pruszynski（2020） · 指令与早期反应
+
+[Voluntary modification of rapid tactile-motor responses during reaching differs from its visuomotor counterpart](https://doi.org/10.1152/jn.00232.2020)
+
+Journal of Neurophysiology 124(1)，284–294 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/32584635/)
+
+在要求反向修正时，对触觉和视觉变化的早期反应可调性不同。可见运动与早期肌肉活动分开考察，不宜把“没有转身”解释成“没有神经反应”。
+
+### R56 · Dimitriou、Wolpert、Franklin（2013） · 运动阶段
+
+[The Temporal Evolution of Feedback Gains Rapidly Update to Task Demands](https://doi.org/10.1523/JNEUROSCI.5669-12.2013)
+
+Journal of Neuroscience 33(26)，10898–10909 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/23804109/)
+
+人伸向远近目标时，视觉运动反馈增益随运动进程变化。相似手位置可能对应不同剩余进度。可借鉴近远目标设计，视觉扰动的结果有待在触觉任务重测。
+
+### R57 · Pruszynski、Omrani、Scott（2014） · 神经记录
+
+[Goal-Dependent Modulation of Fast Feedback Responses in Primary Motor Cortex](https://doi.org/10.1523/JNEUROSCI.4520-13.2014)
+
+The Journal of Neuroscience 34(13)，4608–4617 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/24672006/)
+
+两只猴在机械扰动下完成不同目标，初级运动皮层活动出现早期目标相关调节。支持把目标作为候选调节量，不能直接证明人类社交定向有相同通路。
+
+### R58 · Crevecoeur、Thonnard、Lefèvre 等（2016） · 肩手协调
+
+[Long-Latency Feedback Coordinates Upper-Limb and Hand Muscles during Object Manipulation Tasks](https://doi.org/10.1523/ENEURO.0129-15.2016)
+
+eNeuro 3(1)，ENEURO.0129–15.2016 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/27022624/)
+
+人保持抓握同时应对上肢机械扰动，肩部与手部肌肉出现时间接近的目标相关反馈。给同步记录近端、远端活动和握力提供依据。手受力、肌电与可见运动应分别计时。
+
+### R59 · Parziale、Marcelli（2024） · 神经机器人学综述
+
+[Understanding upper-limb movements via neurocomputational models of the sensorimotor system and neurorobotics: where we stand](https://doi.org/10.1007/s10462-023-10694-y)
+
+Artificial Intelligence Review 57(3)，73 · [上肢模型与实体实现](https://link.springer.com/article/10.1007/s10462-023-10694-y)
+
+梳理上肢运动的神经计算模型及机器人实现。用作追踪脑区、回路、身体模型和验证任务的入口。具体性能回到原始实验。
+
+### R60 · Stollenmaier、Ilg、Haeufle（2020） · 神经肌骨仿真
+
+[Predicting Perturbed Human Arm Movements in a Neuro-Musculoskeletal Model to Investigate the Muscular Force Response](https://doi.org/10.3389/fbioe.2020.00308)
+
+Frontiers in Bioengineering and Biotechnology 8，308 · [正文 §2–3](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2020.00308/full)
+
+比较神经肌骨模型与力矩驱动模型，讨论肌腱肌肉黏弹性对扰动后早期响应的贡献。先给被动机械效应单独的对照，模型估算的肌力不等于直接测量。
+
+### R61 · Bruel、Bacha、Boehly 等（2025） · 脊髓与上位调节
+
+[Role and modulation of various spinal pathways for human upper limb control in different gravity conditions](https://doi.org/10.1371/journal.pcbi.1012069)
+
+PLOS Computational Biology 21(1)，e1012069 · [开放全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11737853/) · [模型仓库](https://github.com/AliceBrue/sc_modulation)
+
+不同重力条件下分别调整上位指令或脊髓通路参数，温和变化时两类策略都可能复现目标轨迹。说明轨迹相近时应比较独立观测或新条件预测。研究对象是重力适应。
+
+### R62 · Chacon、Wochner、Hammer 等（2025） · 肌梭反馈
+
+[Closed-loop coupling of both physiological spindle model and spinal pathways for sensorimotor control of human center-out reaching](https://doi.org/10.3389/fncom.2025.1575630)
+
+Frontiers in Computational Neuroscience 19，1575630 · [正文 §5](https://doi.org/10.3389/fncom.2025.1575630)
+
+在伸手仿真中耦合肌梭与脊髓回路，考察负载变化。适合研究反馈连接强度与运动表现。肌梭提供本体感觉，不能把皮肤压力直接当作肌梭输入。
+
+### R63 · Jiang、Bu、Zheng 等（2025） · 循环网络
+
+[The roles of internal dynamics and proprioceptive feedback in motor cortex during movement execution](https://doi.org/10.1016/j.neucom.2025.129551)
+
+Neurocomputing 629，129551 · [论文摘要](https://www.sciencedirect.com/science/article/abs/pii/S0925231225002231)
+
+模拟手臂的本体反馈与运动皮层循环网络耦合，分别干扰内部动力学和回传信号。可借鉴逐项移除信息的检验，不把网络结构相似视为神经机制证据。
+
+### R64 · Koseki、Hayashibe、Owaki（2026） · 机械反例
+
+[Purely Mechanical Muscle Length Feedback Enables Embodied Reflexive Control in Musculoskeletal Robots](https://doi.org/10.1002/aisy.70590)
+
+Advanced Intelligent Systems，e70590 · [正文 §3](https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70590)
+
+肌骨机器人的机械长度反馈能产生反射样行为。检验类脑模型前要排除机械反馈也能解释的现象。该结构与电驱人形平台不同，不能照搬参数。
+
+## 两阶段的连接 · 人际交互、迁移与力控制
+
+### R65 · Cabibihan、El-Noamany、Ahmed 等（2022） · 人际握手
+
+[Guidelines for Robot-to-Human Handshake From the Movement Nuances in Human-to-Human Handshake](https://doi.org/10.3389/frobt.2022.758519)
+
+Frontiers in Robotics and AI 9，758519 · [正文与分期](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2022.758519/full)
+
+同步记录力和位移，把握手分为伸手、接触、返回，并细分接触中的停顿。适合借鉴事件分段，双方预期配合的握手不能代替意外触碰。
+
+### R66 · Shiomi、Zheng、Minato 等（2021） · 机器人主动触人
+
+[Implementation and Evaluation of a Grip Behavior Model to Express Emotions for an Android Robot](https://doi.org/10.3389/frobt.2021.755150)
+
+Frontiers in Robotics and AI 8，755150 · [模型与评估](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.755150/full)
+
+用仿人机器人的抓握动作传达情绪，比较视频情节前后的触摸时机。可参考时机模型与体验评价，输入方向与受触回应相反。
+
+### R67 · Döhring、Müller、Joch（2020） · 双人交接
+
+[Grip-force modulation in human-to-human object handovers: effects of sensory and kinematic manipulations](https://doi.org/10.1038/s41598-020-79129-w)
+
+Scientific Reports 10(1)，22381 · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/33361768/)
+
+操纵感觉可用性及接收者伸手速度，同步观察交接双方的握力。合作任务中应分开标注双方的力，不能用一方的压力推算另一方的主动指令。
+
+### R68 · Niu、Luo、Chou 等（2021） · 类脑实体控制
+
+[Neuromorphic Model of Reflex for Realtime Human-Like Compliant Control of Prosthetic Hand](https://doi.org/10.1007/s10439-020-02596-9)
+
+Annals of Biomedical Engineering 49(2)，673–688 · [论文与实验](https://link.springer.com/article/10.1007/s10439-020-02596-9)
+
+将运动神经元、肌梭和肌肉模型用于假手顺应控制，测握持和刚度等输出。适合作为第二阶段实体案例，无法据此证明拍肩后转向的机制。
+
+### R69 · Chan、Parker、Van der Loos 等（2013） · 人类规律迁移
+
+[A human-inspired object handover controller](https://doi.org/10.1177/0278364913488806)
+
+The International Journal of Robotics Research 32(8)，971–983 · [期刊摘要](https://journals.sagepub.com/doi/10.1177/0278364913488806)
+
+在 PR2 上比较四种物体交接控制器，考察拟人表现与人的偏好。说明“从人提取规律、迁移并做用户评价”已有先例，贡献需要落在具体条件与比较上。
+
+### R70 · 杨天昊、李云开、王雅昕 等（2022） · 国内输入基线
+
+[服务机器人的触觉手势识别](https://doi.org/10.13973/j.cnki.robot.210045)
+
+机器人 44(3)，310–320 · [《机器人》题录与摘要](https://robot.sia.cn/cn/article/doi/10.13973/j.cnki.robot.210045?viewType=HTML) · [原文式 4 和表 2](https://robot.sia.cn/cn/article/pdf/preview/10.13973/j.cnki.robot.210045.pdf)
+
+15 位被试、10 类手势，比较被试内和跨被试分类。可用来说明输入识别和跨人检验，分类准确率不能当作拟人回应质量。
